@@ -46,6 +46,14 @@ I'm a full-stack developer from **Mojokerto, East Java** 🇮🇩 who enjoys tur
 | ♻️ [**CycleTech**](https://github.com/sasbeela/FinalPoject_CycleTech) | Waste management education platform that identifies the type of waste in a photo and recommends crafts to make from it. Team project at Rakamin Academy; I worked on the front end. | Laravel, Tailwind CSS, Hugging Face |
 | 🧵 [**Javanese Batik Classification**](https://github.com/Ivunnn/Klasifikasi_Batik_Jawa_dengan_CNN) | Convolutional neural network that classifies batik images into five regional styles. | Python, TensorFlow, Keras |
 
+## 🧊 My Contributions in 3D
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+
+</div>
+
 ## 🛠️ Tech Stack
 
 <div align="center">
