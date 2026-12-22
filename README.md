@@ -1,24 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=200&section=header&text=Ivan%20Herdianto&fontSize=52&fontColor=ffffff&fontAlignY=38" width="100%" alt="Ivan Herdianto" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F3D2E,100:39D353&height=200&section=header&text=Ivan%20Herdianto&fontSize=52&fontColor=ffffff&fontAlignY=38" width="100%" alt="Ivan Herdianto" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Laravel+at+the+core+%E2%9A%A1;Web+mapping+%26+decision+support+systems;Coding+for+impact%2C+building+for+people" alt="Full-Stack Web Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=39D353&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Laravel+at+the+core+%E2%9A%A1;Web+mapping+%26+decision+support+systems;Coding+for+impact%2C+building+for+people" alt="Full-Stack Web Developer" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://ivanherdianto.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://ivanherdianto.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ivan-herdianto)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:herdiantoivan45@gmail.com)
 
 </div>
 
-## 👋 Hello, World!
+## 👨‍💻 whoami
 
-I'm a full-stack developer from **Mojokerto, East Java** 🇮🇩 who enjoys turning real problems into working web apps, from database design to user interface.
+```bash
+ivan@github:~$ cat profile.yml
+name      : Ivan Herdianto
+role      : Full-Stack Web Developer
+location  : Mojokerto, East Java, Indonesia
+core      : [Laravel, PHP, MySQL]
+building  : Budget estimation (RAB) system @ Perum Jasa Tirta I
+education : Informatics, UPN "Veteran" Jawa Timur (GPA 3.89/4.00)
+certified : BNSP Junior Web Programmer
+```
 
-- 🔭 Currently building a budget estimation (RAB) web system at **Perum Jasa Tirta I**
-- 🎓 Bachelor of Informatics, UPN "Veteran" Jawa Timur (GPA **3.89/4.00**)
-- 🏅 BNSP Certified Junior Web Programmer
-
-## 💼 Experience
+## 💼 git log --experience
 
 #### 🌊 IT Support Intern (Maganghub) · Perum Jasa Tirta I, Mojokerto
 `Nov 2026 – Present`
@@ -54,6 +59,14 @@ I'm a full-stack developer from **Mojokerto, East Java** 🇮🇩 who enjoys tur
 
 </div>
 
+## 🐍 Eating My Commits
+
+<div align="center">
+
+<img src="./dist/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
+
+</div>
+
 ## 🛠️ Tech Stack
 
 <div align="center">
@@ -69,6 +82,6 @@ I'm a full-stack developer from **Mojokerto, East Java** 🇮🇩 who enjoys tur
 
 **💡 Got an idea or an opportunity? Let's talk!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0F3D2E,100:39D353&height=110&section=footer" width="100%" alt="" />
 
 </div>
