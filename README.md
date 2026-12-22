@@ -1,51 +1,66 @@
-# Ivan Herdianto
+<div align="center">
 
-**Full-Stack Web Developer · Laravel**<br>
-Mojokerto, East Java, Indonesia
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=200&section=header&text=Ivan%20Herdianto&fontSize=52&fontColor=ffffff&fontAlignY=38" width="100%" alt="Ivan Herdianto" />
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ivanherdianto.vercel.app-1F6FEB?style=flat-square&labelColor=24292F)](https://ivanherdianto.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ivan--herdianto-1F6FEB?style=flat-square&labelColor=24292F)](https://www.linkedin.com/in/ivan-herdianto)
-[![Email](https://img.shields.io/badge/Email-herdiantoivan45%40gmail.com-1F6FEB?style=flat-square&labelColor=24292F)](mailto:herdiantoivan45@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=6366F1&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Laravel+at+the+core+%E2%9A%A1;Web+mapping+%26+decision+support+systems;Coding+for+impact%2C+building+for+people" alt="Full-Stack Web Developer" />
 
-I build web applications from database design to user interface, with Laravel at the core. My work covers information systems, decision support systems, web mapping, and applications that integrate machine learning.
+[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://ivanherdianto.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ivan-herdianto)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:herdiantoivan45@gmail.com)
 
-- **Education:** Bachelor of Informatics, UPN "Veteran" Jawa Timur (GPA 3.89/4.00)
-- **Experience:** Full Stack Web Developer Intern at PT Mutiara Putri Gemilang; Full Stack Developer Trainee at Rakamin Academy (Kampus Merdeka)
-- **Certification:** BNSP Certificate of Competency, Junior Web Programmer
+</div>
 
-## Featured Projects
+## 👋 Hello, World!
+
+I'm a full-stack developer from **Mojokerto, East Java** 🇮🇩 who enjoys turning real problems into working web apps, from database design to user interface.
+
+- 🔭 Currently building a budget estimation (RAB) web system at **Perum Jasa Tirta I**
+- 🎓 Bachelor of Informatics, UPN "Veteran" Jawa Timur (GPA **3.89/4.00**)
+- 🏅 BNSP Certified Junior Web Programmer
+
+## 💼 Experience
+
+#### 🌊 IT Support Intern (Maganghub) · Perum Jasa Tirta I, Mojokerto
+`Nov 2026 – Present`
+- Developing a modular Laravel system for preparing cost estimates (RAB), designed to reduce manual input and calculation errors
+
+#### 🧑‍💻 Full Stack Web Developer Intern · PT Mutiara Putri Gemilang
+`2025`
+- Built a recruitment decision support system (AHP + Profile Matching) handling 20+ candidates per cycle
+- Delivered features through Agile sprints
+
+#### 📚 Full Stack Developer Trainee · Rakamin Academy (Kampus Merdeka)
+`Sep – Dec 2024`
+- Worked as front-end developer on a waste management education website
+
+#### 🤝 Head of Community Service Department · HIMATIFA
+`Mar 2025 – Jan 2026`
+- Led a team of five and designed community programs, including teaching, blood donation, and orphanage visits
+
+## 🚀 Featured Projects
 
 | Project | Description | Built with |
 | :-- | :-- | :-- |
-| [**SIMPELKESOS**](https://github.com/Ivunnn/SIMPELKESOS) | Social welfare mapping system for Mojokerto Regency. Manages household records, plots them on an interactive map, and analyzes welfare by income decile. | Laravel, MySQL, Bootstrap, Leaflet.js |
-| [**Employee Recruitment DSS**](https://github.com/Ivunnn/Sistem-Rekrutmen-Pegawai-AHP-Profile-Matching) | Decision support system that ranks job candidates using the AHP and Profile Matching methods. Built during my internship. | Laravel, MySQL, Bootstrap |
-| [**CycleTech**](https://github.com/sasbeela/FinalPoject_CycleTech) | Waste management education platform that identifies the type of waste in a photo and recommends crafts to make from it. Team project at Rakamin Academy; I worked on the front end. | Laravel, Tailwind CSS, Hugging Face |
-| [**Javanese Batik Classification**](https://github.com/Ivunnn/Klasifikasi_Batik_Jawa_dengan_CNN) | Convolutional neural network that classifies batik images into five regional styles. | Python, TensorFlow, Keras |
+| 🗺️ [**SIMPELKESOS**](https://github.com/Ivunnn/SIMPELKESOS) | Social welfare mapping system for Mojokerto Regency. Manages household records, plots them on an interactive map, and analyzes welfare by income decile. | Laravel, MySQL, Bootstrap, Leaflet.js |
+| 🎯 [**Employee Recruitment DSS**](https://github.com/Ivunnn/Sistem-Rekrutmen-Pegawai-AHP-Profile-Matching) | Decision support system that ranks job candidates using the AHP and Profile Matching methods. Built during my internship. | Laravel, MySQL, Bootstrap |
+| ♻️ [**CycleTech**](https://github.com/sasbeela/FinalPoject_CycleTech) | Waste management education platform that identifies the type of waste in a photo and recommends crafts to make from it. Team project at Rakamin Academy; I worked on the front end. | Laravel, Tailwind CSS, Hugging Face |
+| 🧵 [**Javanese Batik Classification**](https://github.com/Ivunnn/Klasifikasi_Batik_Jawa_dengan_CNN) | Convolutional neural network that classifies batik images into five regional styles. | Python, TensorFlow, Keras |
 
-## Tech Stack
+## 🛠️ Tech Stack
 
-**Back end**<br>
-![PHP](https://img.shields.io/badge/PHP-24292F?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-24292F?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=white)
+<div align="center">
 
-**Front end**<br>
-![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-24292F?style=flat-square&logo=react&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-24292F?style=flat-square&logo=vuedotjs&logoColor=white)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-24292F?style=flat-square&logo=alpinedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-24292F?style=flat-square&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-24292F?style=flat-square&logo=bootstrap&logoColor=white)
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,js,react,vue,alpinejs,tailwind,bootstrap,python,sklearn,tensorflow,git,postman,figma&perline=8" alt="PHP, Laravel, MySQL, PostgreSQL, JavaScript, React, Vue, Alpine.js, Tailwind CSS, Bootstrap, Python, scikit-learn, TensorFlow, Git, Postman, Figma" />
 
-**Data and mapping**<br>
-![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-24292F?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-24292F?style=flat-square&logo=tensorflow&logoColor=white)
-![GeoPandas](https://img.shields.io/badge/GeoPandas-24292F?style=flat-square&logo=geopandas&logoColor=white)
-![Leaflet](https://img.shields.io/badge/Leaflet-24292F?style=flat-square&logo=leaflet&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
+![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A?style=for-the-badge&logo=geopandas&logoColor=white)
 
-**Tools**<br>
-![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-24292F?style=flat-square&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-24292F?style=flat-square&logo=figma&logoColor=white)
+</div>
+
+<div align="center">
+
+**💡 Got an idea or an opportunity? Let's talk!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:06B6D4&height=110&section=footer" width="100%" alt="" />
+
+</div>
